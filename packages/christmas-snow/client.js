@@ -149,7 +149,7 @@ body[${MARK}="on"] ._6qcDqa_avatar::before {
   body[${MARK}="on"] ._5Qcc8a_trigger:hover ._5Qcc8a_avatar::before,
   body[${MARK}="on"] ._5Qcc8a_trigger:focus-visible ._5Qcc8a_avatar::before,
   body[${MARK}="on"] ._6qcDqa_identity:hover ._6qcDqa_avatar::before {
-    transform: rotate(-5deg) scale(1.04);
+    transform: translateY(-1.5px) scale(1.03);
   }
 }
 
