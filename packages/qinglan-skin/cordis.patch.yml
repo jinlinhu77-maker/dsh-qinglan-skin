@@ -1,0 +1,3 @@
+- insert:
+    - id: qinglan-skin
+      name: '@local/dsh-qinglan-skin'
